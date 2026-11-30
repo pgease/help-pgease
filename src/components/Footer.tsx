@@ -70,7 +70,23 @@ export const Footer: React.FC = () => (
         </div>
       </div>
 
-      <div className="mt-8 border-t border-slate-200 pt-6 text-xs text-slate-500">© {new Date().getFullYear()} PG Ease. All rights reserved.</div>
+      <div className="mt-8 border-t border-slate-200 pt-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 text-xs text-slate-500">
+        <span>© {new Date().getFullYear()} PG EASE SOLUTIONS. All rights reserved.</span>
+        <div className="flex flex-wrap items-center gap-4">
+          <a href="https://pgease.com/privacy-policy" target="_blank" rel="noopener noreferrer" className="hover:text-slate-900">
+            Privacy Policy
+          </a>
+          <a href="https://pgease.com/refund-policy" target="_blank" rel="noopener noreferrer" className="hover:text-slate-900">
+            Refund Policy
+          </a>
+          <a href="https://pgease.com/contact" target="_blank" rel="noopener noreferrer" className="hover:text-slate-900">
+            Contact
+          </a>
+          <a href="https://pgease.com/delete-account" target="_blank" rel="noopener noreferrer" className="hover:text-slate-900">
+            Delete Account
+          </a>
+        </div>
+      </div>
     </Container>
   </footer>
 );

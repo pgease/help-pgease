@@ -61,6 +61,14 @@ export const HELP_TOPICS: HelpTopic[] = [
     modules: ['billing'],
     ownerAppPath: '/plans',
   },
+  {
+    key: 'legal',
+    title: 'Legal & Policies',
+    description:
+      'Privacy Policies, Refund & Cancellation Policies, account deletion, and grievance contact for PG Owners and Tenants.',
+    modules: ['legal'],
+    ownerAppPath: 'https://pgease.com/privacy-policy',
+  },
 ];
 
 /** Most specific topic for a module ("Getting started" is a catch-all, so it's tried last). */
